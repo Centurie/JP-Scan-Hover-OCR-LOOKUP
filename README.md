@@ -2,7 +2,8 @@
 Reads Japanese text from your clipboard and pops out the meaning. Best paired with 'ShareX', personally, and scan the text from manga, video, text or any source and get the precise meaning from JP dictionary. It works like Yomitan.
 Load locally, run locally offline. 
 Watch videos on how to use ShareX and enable copy to clipboard. (Not sponsored, I use it so it makes sense to get you the easiest route with no errors.)
-<img width="1913" height="953" alt="image" src="https://github.com/user-attachments/assets/264207d9-90d2-4d93-a406-58c2a95212c0" />
+<img width="1809" height="953" alt="Screenshot 2026-12-06 174100" src="https://github.com/user-attachments/assets/916775ff-df5e-4fa3-9235-5bfe31065cdc" />
+
 <img width="978" height="868" alt="image" src="https://github.com/user-attachments/assets/feaddb79-9a12-4858-880f-8fba776c1e52" />
 
 Normally, you extract it and open the browser extension page, then go to developer mode and load it there. Nothing more.
