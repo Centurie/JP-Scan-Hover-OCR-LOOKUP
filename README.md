@@ -7,17 +7,16 @@ Normally, you extract it and open the browser extension page, then go to develop
 (Because the program is not readily available as an extension itself, you can download it and use it within a minute)
 
 
-OUTLOOK for r1039.zip as provided.
+OUTLOOK for JPTranslatorAdvanced.zip as provided.
 Make sure to reload your webpage after setting up the extension.
-<img width="391" height="682" alt="image" src="https://github.com/user-attachments/assets/eae26751-c0c5-4c37-814c-2212006814f5" />
+<img width="1917" height="1078" alt="Screenshot 2026-12-06 172842" src="https://github.com/user-attachments/assets/779dd245-9eed-4f70-bd4b-028830415cfc" />
 
 
-For r39-asbplayer.zip:
 
+For rasb-romanji.zip:
 
-<img width="422" height="423" alt="image" src="https://github.com/user-attachments/assets/b8c2f372-a3c0-4bed-b3e8-85828c0fa7d0" />
-
-
+<img width="446" height="762" alt="Screenshot 2026-12-06 173623" src="https://github.com/user-attachments/assets/01aeef82-40bd-4e42-839c-3aef2b6e91ca" />
+<img width="446" height="730" alt="image" src="https://github.com/user-attachments/assets/25f48e31-667b-4111-a42d-063fc7238367" />
 
 Step 1: Extract
 
